@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmad Creation - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+    </div>
+    
+    <!-- Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">AC</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#features" class="nav-link">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero aurora cyberpunk-grid">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight">Ahmad Creation</span>
+                    </h1>
+                    <p class="hero-subtitle neon-pulse">Creative Developer & UI/UX Designer</p>
+                    <p class="hero-description">
+                        I'm Ahmed — a builder, thinker, and creator in the digital world.
+                        My work blends technology, creativity, and strategy to craft websites that don't just look good, but perform, convert, and inspire.
+                        Every project I create is designed to feel next-level, because average has never been my goal.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#" class="btn btn-secondary">Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-card liquid-morph">
+                        <div class="profile-image">
+                            <img src="ahmad-profile.jpg" alt="Ahmad Creation">
+                        </div>
+                        <div class="profile-info">
+                            <h3>Ahmad Creation</h3>
+                            <p>Full Stack Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Languages</h3>
+                    <div class="skills-typing-container">
+                        <div class="skills-typing-text typing-text"></div>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>HTML/CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>PHP</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-card glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education & Certificates</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-date">Present</div>
+                                <h4>BCA - Bachelor of Computer Application</h4>
+                                <p>IMJISC College</p>
+                            </div>
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-date">2022</div>
+                                <h4>Full Stack Web Development</h4>
+                                <p>Udacity Certificate</p>
+                            </div>
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <div class="timeline-date">2023</div>
+                                <h4>UI/UX figma Practice</h4>
+                                <p>Coursera Certificate</p>
+                            </div>
+                            <div class="timeline-dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="floating-star-1">⭐</div>
+        <div class="floating-star-2">✨</div>
+        <div class="floating-star-3">💫</div>
+        <div class="container">
+            <h2 class="section-title">Premium Features & Services</h2>
+            <div class="features-grid">
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Enterprise Web Development</h3>
+                    <p>Building scalable, high-performance web applications with enterprise-grade architecture and cutting-edge technologies.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>Custom Web Applications</li>
+                        <li><i class="fas fa-check"></i>Progressive Web Apps (PWA)</li>
+                        <li><i class="fas fa-check"></i>Real-time Applications</li>
+                        <li><i class="fas fa-check"></i>Cloud Architecture</li>
+                        <li><i class="fas fa-check"></i>Microservices Development</li>
+                        <li><i class="fas fa-check"></i>API Development & Integration</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Premium Mobile App Development</h3>
+                    <p>Creating native and cross-platform mobile applications with stunning UI/UX and optimal performance across all devices.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>iOS & Android Native Apps</li>
+                        <li><i class="fas fa-check"></i>React Native Development</li>
+                        <li><i class="fas fa-check"></i>Flutter Applications</li>
+                        <li><i class="fas fa-check"></i>App Store Optimization</li>
+                        <li><i class="fas fa-check"></i>Push Notifications</li>
+                        <li><i class="fas fa-check"></i>Offline Functionality</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Flutter</span>
+                        <span class="tech-tag">Swift</span>
+                        <span class="tech-tag">Kotlin</span>
+                    </div>
+                </div>
+
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Advanced UI/UX Design</h3>
+                    <p>Crafting exceptional user experiences with data-driven design decisions, modern aesthetics, and accessibility standards.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>User Research & Analysis</li>
+                        <li><i class="fas fa-check"></i>Interactive Prototypes</li>
+                        <li><i class="fas fa-check"></i>Design Systems</li>
+                        <li><i class="fas fa-check"></i>Motion Design & Animations</li>
+                        <li><i class="fas fa-check"></i>Accessibility (WCAG) Compliance</li>
+                        <li><i class="fas fa-check"></i>Usability Testing</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Figma</span>
+                        <span class="tech-tag">Adobe XD</span>
+                        <span class="tech-tag">Sketch</span>
+                        <span class="tech-tag">Framer</span>
+                    </div>
+                </div>
+
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI & Machine Learning Integration</h3>
+                    <p>Implementing intelligent solutions with advanced AI/ML capabilities to automate processes and enhance user experiences.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>Custom AI Models</li>
+                        <li><i class="fas fa-check"></i>Natural Language Processing</li>
+                        <li><i class="fas fa-check"></i>Computer Vision Solutions</li>
+                        <li><i class="fas fa-check"></i>Predictive Analytics</li>
+                        <li><i class="fas fa-check"></i>Intelligent Chatbots</li>
+                        <li><i class="fas fa-check"></i>Recommendation Systems</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">OpenAI</span>
+                        <span class="tech-tag">Python</span>
+                    </div>
+                </div>
+
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Advanced E-commerce Solutions</h3>
+                    <p>Building sophisticated online stores with AI-powered features, advanced analytics, and seamless customer experiences.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>Custom E-commerce Platforms</li>
+                        <li><i class="fas fa-check"></i>Multi-vendor Marketplaces</li>
+                        <li><i class="fas fa-check"></i>AI Product Recommendations</li>
+                        <li><i class="fas fa-check"></i>Advanced Analytics Dashboard</li>
+                        <li><i class="fas fa-check"></i>Inventory Management Systems</li>
+                        <li><i class="fas fa-check"></i>Multi-payment Gateway Integration</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Shopify Plus</span>
+                        <span class="tech-tag">Magento</span>
+                        <span class="tech-tag">WooCommerce</span>
+                        <span class="tech-tag">Stripe</span>
+                    </div>
+                </div>
+
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Performance & SEO Optimization</h3>
+                    <p>Maximizing website performance, search engine rankings, and user experience with advanced optimization techniques.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>Advanced SEO Strategies</li>
+                        <li><i class="fas fa-check"></i>Core Web Vitals Optimization</li>
+                        <li><i class="fas fa-check"></i>Database Performance Tuning</li>
+                        <li><i class="fas fa-check"></i>CDN Implementation</li>
+                        <li><i class="fas fa-check"></i>Security Hardening</li>
+                        <li><i class="fas fa-check"></i>Conversion Rate Optimization</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Google Analytics</span>
+                        <span class="tech-tag">SEMrush</span>
+                        <span class="tech-tag">Vercel</span>
+                        <span class="tech-tag">Cloudflare</span>
+                    </div>
+                </div>
+
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database & Cloud Architecture</h3>
+                    <p>Designing scalable database solutions and cloud infrastructure for optimal performance and reliability.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>Cloud Migration Services</li>
+                        <li><i class="fas fa-check"></i>Microservices Architecture</li>
+                        <li><i class="fas fa-check"></i>Database Design & Optimization</li>
+                        <li><i class="fas fa-check"></i>DevOps & CI/CD Pipelines</li>
+                        <li><i class="fas fa-check"></i>Container orchestration</li>
+                        <li><i class="fas fa-check"></i>Serverless Solutions</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Google Cloud</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Kubernetes</span>
+                    </div>
+                </div>
+
+                <div class="feature-card glass-card premium-feature">
+                    <div class="feature-badge">Premium</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity & Compliance</h3>
+                    <p>Implementing robust security measures and ensuring compliance with industry standards and regulations.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i>Security Audits & Assessments</li>
+                        <li><i class="fas fa-check"></i>Penetration Testing</li>
+                        <li><i class="fas fa-check"></i>GDPR Compliance</li>
+                        <li><i class="fas fa-check"></i>SSL/TLS Implementation</li>
+                        <li><i class="fas fa-check"></i>Data Encryption</li>
+                        <li><i class="fas fa-check"></i>Security Monitoring</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">OWASP</span>
+                        <span class="tech-tag">SSL</span>
+                        <span class="tech-tag">OAuth</span>
+                        <span class="tech-tag">JWT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project1-dashboard.jpg" alt="AI-Powered Portfolio">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-project="aiportfolio">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI-Powered Portfolio Website</h3>
+                        <p>Major project 2024 - Intelligent portfolio with AI-driven content generation, personalized recommendations, and adaptive user experience.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI/ML</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project3-ecommerce.jpg" alt="E-commerce Website">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-project="ecommerce">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Website</h3>
+                        <p>Full-featured online shopping platform with payment integration, user authentication, and admin dashboard.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Stripe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project2-portfolio.jpg" alt="Social Media Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-project="social">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Modern Portfolio Website</h3>
+                        <p>Responsive portfolio built with Vue.js and Tailwind CSS, featuring smooth animations and modern design.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Tailwind</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project4-floral.jpg" alt="Task Management">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-project="taskmanager">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Floral Shop Website</h3>
+                        <p>Elegant flower shop homepage with modern UI design, product gallery, and online ordering system.</p>
+                        <div class="project-tags">
+                            <span class="tag">WordPress</span>
+                            <span class="tag">Elementor</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">WooCommerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project5-app.jpg" alt="Weather App">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-project="weather">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mobile App Design</h3>
+                        <p>Modern mobile application with intuitive user interface and seamless user experience design.</p>
+                        <div class="project-tags">
+                            <span class="tag">Mobile UI</span>
+                            <span class="tag">UX Design</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project6-weather.jpg" alt="Blog Platform">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-project="blog">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather Application</h3>
+                        <p>Beautiful weather app with real-time forecasts, interactive maps, and location-based services.</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">API</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Geolocation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Detail Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info glass-card">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always interested in hearing about new projects and opportunities.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:codingwithsuhail@gmail.com" class="email-link">codingwithsuhail@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 8088271964</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Karnataka, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/codingwithsuhaill?igsh=N3lscmlsYWk3Z3cy&utm_source=qr" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form glass-card">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ahmad Creation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
